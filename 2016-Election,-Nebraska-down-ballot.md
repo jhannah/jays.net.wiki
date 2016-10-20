@@ -6,7 +6,8 @@ Starting point: [NickW FB Post](https://www.facebook.com/rannick/posts/101013971
 * Brad Ashford Democratic
 * Steven Laird Libertarian
 
-* JayH: I've done almost zero research so far.
+---
+* JayH: I've done almost zero research so far, just a stack of flyers on my desk from mail and a single knock-on-door that targeted me FOR Ashford because I'm registered independent.
 
 ## Other candidates
 
