@@ -43,7 +43,7 @@ JayH: Looks like we share zero judges (I'm Sarpy county). NickA recommends [this
 
 ## Referendums
 
-* 426
+* 426: Death penalty
     * NickW: RETAIN - The death penalty costs too much, and has a lot of negative side effects on our society.
     * JayH: ??? - I tend to be pro death penalty in the abstract, opposed to it in practice. I haven't studied Nebraska stats / history, would love to be educated on this front. (Anyone want to podcast it?)
 
