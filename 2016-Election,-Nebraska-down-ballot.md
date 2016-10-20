@@ -42,6 +42,16 @@ NickW: Judges are really hard, I had to make decisions using a survey and usuall
 
 JayH: Looks like we share zero judges (I'm Sarpy county). NickA recommends [this research resource](http://www.eyeonthebench.org/Judges/).
 
+## Sarpy County
+
+* Consolidation of County Offices Election
+    * JayH: YES. I assume consolidation is a good thing, based on zero research. I'll try Googling.
+
+* State Board of Education District 2
+    * Glen A. Flint
+    * Lisa Fricke
+    * JayH: Anyone know anything about these folks?
+
 ## Referendums
 
 * 426: Death penalty
