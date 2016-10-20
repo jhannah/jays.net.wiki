@@ -38,6 +38,7 @@ NickW: If you're feeling a little bit harsher toward judges, these ones I'm iffy
     * NickW: Seems like [not a lover of open information](http://www.eyeonthebench.org/Calling_Them_Out/files/judge_kelly_transcript_refuse.php)
 
 NickW: Judges are really hard, I had to make decisions using a survey and usually one news article.
+
 JayH: Looks like we share zero judges (I'm Sarpy county). NickA recommends [this research resource](http://www.eyeonthebench.org/Judges/).
 
 ## Referendums
