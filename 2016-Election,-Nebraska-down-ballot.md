@@ -1,4 +1,5 @@
-Starting point: [NickW FB Post](https://www.facebook.com/rannick/posts/10101397138830013?hc_location=ufi)
+* Starting point: [NickW FB Post](https://www.facebook.com/rannick/posts/10101397138830013?hc_location=ufi)
+* [JayH's VoteSocial from 2014](https://github.com/jhannah/VoteSocial)
 
 ## Congress District 2
 
