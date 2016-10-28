@@ -29,7 +29,7 @@ NickW: These people seem more preferable to me than their opponents:
 
 ## Judges
 
-* NickA recommends [this research resource](http://www.eyeonthebench.org/Judges/).
+* NickA recommends [Eye on the Bench](http://www.eyeonthebench.org/Judges/).
 * MarcusR recommends [the NSBA Judicial Poll](https://c.ymcdn.com/sites/nebar.site-ym.com/resource/resmgr/For_the_Public/2016_JudicalPoll_COMPLETE.pdf).
 
 NickW: RETAIN all the judges except:
