@@ -1,5 +1,6 @@
 * Starting point: [NickW FB Post](https://www.facebook.com/rannick/posts/10101397138830013?hc_location=ufi)
 * [JayH's VoteSocial from 2014](https://github.com/jhannah/VoteSocial)
+* [Omaha World Herald voter guide](http://dataomaha.com/2016/guide/) - also has editorial board endorsements (leans conservative, fyi)
 
 ## Congress District 2
 
@@ -23,6 +24,7 @@ NickW: These people seem more preferable to me than their opponents:
     * NickW: You get to vote for two on this one, Jack Frost has been on the board my entire life, and Mike McGowan seems qualified as well, but both seem less pro-union than Tom Wurtz. I can't pick between those two. Basically, if you think the M's pub fire is MUD's fault, don't vote Frost, i guess... 
     * NickW: Do not vote Krystal Gabel unless you really think weed is a deciding factor in decisions around natural gas and water resources.
     * JayH: Yay! This cluster IS on my ballot. Nick if you have any links I'm happy to read them. Otherwise I'll be Googling. 
+    * MattS: McGowan and Wurtz, going based on [OWH's endorsements](http://www.omaha.com/opinion/editorial-mud-needs-new-voices-this-year/article_4a038ea3-ce01-524b-8727-67f8e8362bc4.html)
 * Michael Young - MCC
     * NickW: Because he's awesome, and i know he's uncontested, but he seems like such a great person online, at least
     * JayH: Not on my ballot. Has an uncontested person ever lost an election?
@@ -35,6 +37,11 @@ NickW: These people seem more preferable to me than their opponents:
 NickW: RETAIN all the judges except:
 * Barrett and Marcuzzo - [a little bit of a scandal](http://journalstar.com/news/state-and-regional/govt-and-politics/article_26155054-2a1c-5369-845d-ae00cd1fbac3.html)
 * Crnkovich - She has the [lowest rating among judges](http://c.ymcdn.com/sites/www.nebar.com/resource/resmgr/For_the_Public/2016_JudicalPoll_COMPLETE.pdf)
+
+MattS: Judges: RETAIN ALL but Crnkovich (Douglas County District 4 for me)
+* Marcuzzo [already suspended in 09 for scandal](http://siouxcityjournal.com/news/state-and-regional/judge-in-omaha-suspended-by-nebraska-supreme-court/article_f5000756-3493-58d3-9c24-c83eeadec843.html), re-elected since. Paid societal debt in my mind
+* Marcuzzo also [targeted by Trump voters](http://www.omaha.com/news/metro/douglas-county-judges-earn-lowest-scores-in-survey-of-nebraska/article_706a1c0c-f436-5b0a-97ce-81adba86e7d2.html) for not throwing book at illegal immigrant. Might send wrong message to dump.
+* Crnkovich - low ratings b/c of [continually bad temperament](http://www.omaha.com/news/metro/douglas-county-judges-earn-lowest-scores-in-survey-of-nebraska/article_706a1c0c-f436-5b0a-97ce-81adba86e7d2.html), demeans juveniles, retaliatory behavior
 
 NickW: If you're feeling a little bit harsher toward judges, these ones I'm iffy on:
 * Schatz
@@ -52,6 +59,12 @@ JayH: Looks like we share zero judges (I'm Sarpy county). The judges on my ballo
 * Hoffert
 * Coe
 * Wester
+
+MattS: Douglas County Commissioner District 5 - Mark Kraft
+* Opponent (Mary Jane Truemper) leader of anti sex-ed nightmare last year w/ OPS, very conservative
+
+MattS: Board Of Directors Papio Missouri River Natural Resources District Subdistrict 7 - Patrick Leahy
+* Default, can't find info on opponent
 
 ## Sarpy County
 
