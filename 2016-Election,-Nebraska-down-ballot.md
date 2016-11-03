@@ -66,6 +66,9 @@ MattS: Douglas County Commissioner District 5 - Mark Kraft
 MattS: Board Of Directors Papio Missouri River Natural Resources District Subdistrict 7 - Patrick Leahy
 * Default, can't find info on opponent
 
+MattS: Board of Education OPS Subdistrict 3 - Alex Gates
+* Because he's a good dude and would be good on the board
+
 ## Sarpy County
 
 * Consolidation of County Offices Election
