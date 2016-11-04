@@ -1,8 +1,10 @@
+## Misc and Voter Guides
+
 * Starting point: [NickW FB Post](https://www.facebook.com/rannick/posts/10101397138830013?hc_location=ufi)
 * [JayH's VoteSocial from 2014](https://github.com/jhannah/VoteSocial)
-* [Omaha World Herald voter guide](http://dataomaha.com/2016/guide/) - also has editorial board endorsements (leans conservative, fyi)
-* [American Motorcycle Association voter guide](https://cqrcengage.com/amacycle/NE)
-* [Brady Campaign to Prevent Gun Violence vote guide](http://lapdogscorecard.org/?utm_medium=email&utm_source=brady&utm_content=7&utm_campaign=BCAM-ORG-NEBRASKAELECTION-2016&source=BCAM-ORG-NEBRASKAELECTION-2016)
+* [Omaha World Herald](http://dataomaha.com/2016/guide/) - also has editorial board endorsements (leans conservative, fyi)
+* [American Motorcycle Association](https://cqrcengage.com/amacycle/NE)
+* [Brady Campaign to Prevent Gun Violence](http://lapdogscorecard.org/?utm_medium=email&utm_source=brady&utm_content=7&utm_campaign=BCAM-ORG-NEBRASKAELECTION-2016&source=BCAM-ORG-NEBRASKAELECTION-2016)
 
 ## Congress District 2
 
